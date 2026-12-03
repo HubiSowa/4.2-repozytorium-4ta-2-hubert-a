@@ -30,3 +30,9 @@ Repozytorium startowe z konstytucją projektu oraz pierwszą decyzją architekto
 - **Wybrana zasada:** „Constitution supersedes all other practices” (konstytucja stoi ponad innymi praktykami).
 - **Źródło i data:** GitHub Spec Kit (`constitution-template.md`), odczytano: 2026-09-02.
 - **Dlaczego dla notatnika byłaby bez sensu:** Dla małego, lokalnego notatnika jednej osoby rozbudowana ceremonia procesowa jak dla dużych zespołów jest zbędna — wystarczy krótki zbiór kilku nienaruszalnych założeń.
+## Kryteria akceptacji dla wybranych zdań (4.3)
+1. Kiedy użytkownik uruchomi aplikację, to program uruchamia się w czasie krótszym niż dwie sekundy. Sprawdzenie: zmierzyć czas od uruchomienia programu do gotowości interfejsu.
+2. Kiedy tytuł notatki jest pusty, to przycisk zapisu pozostaje nieaktywny, a notatka nie jest zapisywana. Sprawdzenie: zostawić puste pole tytułu i sprawdzić stan przycisku zapisu oraz zawartość pliku.
+3. Kiedy zapisano kilka notatek, to lista wyświetla je w kolejności od najnowszej. Sprawdzenie: dodać kilka wpisów i porównać ich kolejność na liście z kolejnością zapisu.
+4. Kiedy plik z notatkami zapisywany jest na dysku, to program zapisuje go w kodowaniu UTF-8. Sprawdzenie: otworzyć plik w edytorze i zweryfikować kodowanie znaków UTF-8.
+5. Kiedy aplikacja działa w trybie bez dostępu do sieci, to wszystkie funkcje notatnika działają bez połączenia z internetem. Sprawdzenie: wyłączyć sieć i wykonać zapis oraz odczyt notatek.
