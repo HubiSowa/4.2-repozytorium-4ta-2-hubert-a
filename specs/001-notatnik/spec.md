@@ -25,8 +25,10 @@ K3. Kiedy zapiszę notatkę z tytułem „Żółć” i treścią „Zażółć 
 K4. Kiedy zamknę program i uruchomię go ponownie, to liczba notatek na liście zgadza się z liczbą wpisów w pliku. Sprawdzenie: porównać liczbę wpisów w pliku z liczbą pozycji na liście po ponownym uruchomieniu.
 K5. Kiedy pole tytułu jest puste (lub zawiera same spacje), to zapis jest niemożliwy, a plik z notatkami pozostaje bez zmian. Sprawdzenie: spróbować zapisać notatkę bez tytułu i sprawdzić zawartość oraz czas modyfikacji pliku.
 K6. Kiedy plik z notatkami nie istnieje przy starcie aplikacji, to program uruchamia się z pustą listą i tworzy ten plik przy pierwszym poprawnym zapisie. Sprawdzenie: usunąć plik z dysku, uruchomić program, a następnie zapisać jedną notatkę.
-K7. Kiedy program budowany jest poleceniem kompilacji, to proces kończy się bez błędów. Sprawdzenie: uruchomić budowanie projektu i sprawdzić wynik polecenia.
+K7. Kiedy uruchamiam polecenie budowania projektu, to proces kończy się bez błędów. Sprawdzenie: uruchomić budowanie projektu i sprawdzić wynik polecenia.
 
 ## Do ustalenia
-- [DO USTALENIA] Co ma zrobić program, jeśli plik z notatkami jest w chwili zapisu otwarty lub zablokowany przez inny program?
-- [DO USTALENIA] Jak dokładnie nazywa się plik z notatkami oraz jaki jest dokładny format daty i godziny w jego nagłówku (decyzja 0001)?
+- [DO USTALENIA] Co ma zrobić program, jeśli plik z notatkami jest w chwili zapisu otwarty lub zablokowany przez inny program (w tym jaki komunikat po polsku ma pokazać)?
+- [DO USTALENIA] Jak dokładnie nazywa się plik z notatkami oraz jaki jest dokładny wzór nagłówka z datą, godziną i tytułem (decyzja 0001)?
+- [DO USTALENIA] Czy treść notatki może być pusta, gdy tytuł jest wypełniony?
+- [DO USTALENIA] Jak ustalana jest kolejność „od najnowszej”, jeśli plik z notatkami był modyfikowany ręcznie poza aplikacją?
